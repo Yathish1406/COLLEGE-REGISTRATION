@@ -1,0 +1,95 @@
+/* General Page Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #2193b0, #6dd5ed);
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    background: #003366;
+    color: white;
+    padding: 18px;
+    margin: 0;
+}
+
+p {
+    text-align: center;
+}
+
+/* Form Container */
+form {
+    width: 85%;
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.4);
+}
+
+/* Fieldset Styling */
+fieldset {
+    border: 2px solid #003366;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    background: #003366;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+/* Inputs and Selects */
+input, select, textarea {
+    padding: 8px;
+    margin-top: 6px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    width: 95%;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+}
+
+/* Buttons */
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button[type="submit"] {
+    background: #007bff;
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background: #0056b3;
+}
+
+button[type="reset"] {
+    background: gray;
+    color: white;
+}
+
+button[type="reset"]:hover {
+    background: #333;
+}
+
+/* Footer */
+center p {
+    color: white;
+}
+
+hr {
+    border: 2px solid white;
+}
